@@ -1,16 +1,62 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Writing
+Smart Task Manager
+A MERN Stack Task Management Application built using MongoDB, Express.js, React.js, and Node.js.
+Features
+Add new tasks
+View all tasks
+Edit existing tasks
+Delete tasks
+Mark tasks as completed or pending
+Search tasks by title
+Filter tasks (All, Completed, Pending)
+Store tasks in MongoDB database
+Technologies Used
+Frontend: React.js, CSS
+Backend: Node.js, Express.js
+Database: MongoDB
+Tools: VS Code, Git, GitHub
+Project Structure
+smart-task-manager/
+├── public/
+├── src/
+│   ├── App.jsx
+│   └── App.css
+├── server/
+│   ├── models/
+│   ├── db.js
+│   ├── server.js
+│   └── .env
+├── package.json
+└── README.md
+Installation and Setup
+Clone the repository:
+git clone https://github.com/sravanthisrungarapati/smart-task-manager.git
+Open the project folder:
+cd smart-task-manager
+Install frontend dependencies:
+npm install
+Configure MongoDB connection in server/.env:
+MONGO_URI=your_mongodb_connection_string
+Start the backend server:
+node server.js
+Run this command from the server folder.
+Start the frontend in another terminal:
+npm run dev
+API Endpoints
+Method
+Endpoint
+Description
+GET
+/api/tasks
+Get all tasks
+POST
+/api/tasks
+Add a task
+PUT
+/api/tasks/:id
+Update a task
+DELETE
+/api/tasks/:id
+Delete a task
+Author
+Sravanthi Srungarapati
